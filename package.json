@@ -1,0 +1,19 @@
+{
+  "name": "zweitgedaechtnis",
+  "version": "1.0.0",
+  "description": "Dein zweites Gedächtnis – ADHS-freundliche Gedanken-Ablage als GitHub-Pages-PWA mit Claude als sortierendem Gehirn.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "node scripts/dev.js",
+    "selftest": "node scripts/selftest.js",
+    "icons": "node scripts/make-icons.js",
+    "verify": "node scripts/verify.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "playwright": "^1.56.1"
+  }
+}
